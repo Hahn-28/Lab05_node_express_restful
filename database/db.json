@@ -1,0 +1,115 @@
+{
+  "tickets": [
+    {
+      "id": "0a270299-f2ce-441b-9c20-a393c15d2c2c",
+      "title": "Problema 2",
+      "description": "Ocurrió un error en el sistema esto es una prueba",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "72935017-452d-4624-8bb6-807ce5432a34",
+      "title": "Problema 3",
+      "description": "Ocurrió un error en el sistema esto es una prueba",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "34b25a50-ab58-46b9-a990-fc34be6080d8",
+      "title": "Problema 4",
+      "description": "Ocurrió un error en el sistema esto es una prueba",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "a2485841-446f-4203-a661-d3012be68b48",
+      "title": "Problema 6",
+      "description": "Ocurrió un error en el sistema esto es una prueba 6",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "ca000df0-9f7d-4d71-8377-32b617ee48d2",
+      "title": "Problema 7",
+      "description": "Ocurrió un error en el sistema esto es una prueba 7",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "ac0212e1-0ae7-4a18-ae7e-5ddbfa1e10af",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "4087a1bc-9080-4c23-8f64-1ae374ea300c",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "e3d9aef8-b4f7-47fe-9119-aedf71329de6"
+    },
+    {
+      "id": "c3be71b0-5cc4-4e1a-b493-d04329e281e2",
+      "type": "email",
+      "message": "El ticket e3d9aef8-b4f7-47fe-9119-aedf71329de6 fue asignado a Hector Castro Peñaloza",
+      "status": "pending",
+      "ticketId": "e3d9aef8-b4f7-47fe-9119-aedf71329de6"
+    },
+    {
+      "id": "7509f108-2981-4c0c-8997-66708a8890fd",
+      "type": "push",
+      "message": "El ticket e3d9aef8-b4f7-47fe-9119-aedf71329de6 cambió a asignado",
+      "status": "pending",
+      "ticketId": "e3d9aef8-b4f7-47fe-9119-aedf71329de6"
+    },
+    {
+      "id": "0f688c72-bcc8-42dd-bb39-563aacda5d9f",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 2",
+      "status": "pending",
+      "ticketId": "0a270299-f2ce-441b-9c20-a393c15d2c2c"
+    },
+    {
+      "id": "efc2d02c-dbda-4c46-b7a2-530679062360",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 3",
+      "status": "pending",
+      "ticketId": "72935017-452d-4624-8bb6-807ce5432a34"
+    },
+    {
+      "id": "0876399a-9e03-4913-a748-c7fe8629c6fe",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 4",
+      "status": "pending",
+      "ticketId": "34b25a50-ab58-46b9-a990-fc34be6080d8"
+    },
+    {
+      "id": "2abe734a-6fbd-41f3-91ea-2aa49b6facfc",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 6",
+      "status": "pending",
+      "ticketId": "a2485841-446f-4203-a661-d3012be68b48"
+    },
+    {
+      "id": "1fa5c77d-fe48-405a-81d3-8be16de0b291",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 7",
+      "status": "pending",
+      "ticketId": "ca000df0-9f7d-4d71-8377-32b617ee48d2"
+    },
+    {
+      "id": "a34423bd-172f-46e0-9966-9ce0e6274186",
+      "type": "email",
+      "message": "Nuevo ticket creado: undefined",
+      "status": "pending",
+      "ticketId": "ac0212e1-0ae7-4a18-ae7e-5ddbfa1e10af"
+    }
+  ]
+}
